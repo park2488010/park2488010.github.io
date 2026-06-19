@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박찬범 포트폴리오 - 네러티브 다이어그램 (원본 비율 유지)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <p class="motto">"Do your best and forget the rest"</p>
+        <h1 class="main-title">박찬범</h1>
+    </header>
+    
+    <main class="container">
+        <div class="grid-layout">
+            <section class="card" onclick="openModal('modal-personality')">
+                <h2 class="section-title">성격 (나의 특징)</h2>
+                <div class="card-preview">
+                    <p>조용하고 내향적인 차분한 성격의 특징에 대한 요약 개요입니다.</p>
+                    <span class="click-hint">클릭하여 상세보기</span>
+                </div>
+            </section>
+
+            <section class="card" onclick="openModal('modal-hobbies')">
+                <h2 class="section-title">취미 및 활동</h2>
+                <div class="card-preview">
+                    <p>다양한 엔터테인먼트 활동 및 선호하는 음악 장르 요약입니다.</p>
+                    <span class="click-hint">클릭하여 상세보기</span>
+                </div>
+            </section>
+
+            <section class="card" onclick="openModal('modal-experience')">
+                <h2 class="section-title">경험과 여정 (경험, 콘텐츠)</h2>
+                <div class="card-preview">
+                    <p>문화 콘텐츠 선호도 요약입니다.</p>
+                    <span class="click-hint">클릭하여 상세보기</span>
+                </div>
+            </section>
+
+            <section class="card" onclick="openModal('modal-goals')">
+                <h2 class="section-title">미래 목표와 꿈</h2>
+                <div class="card-preview">
+                    <p>게임 개발자로서 지니고 있는 장래희망과 구체적 목표 요약입니다.</p>
+                    <span class="click-hint">클릭하여 상세보기</span>
+                </div>
+            </section>
+
+            <section class="card full-width" onclick="openModal('modal-integration')">
+                <h2 class="section-title">학업 준비 및 자격증 준비사항 통합 과정</h2>
+                <div class="card-preview">
+                    <p>IT/개발 진로를 위해 현재 준비 중인 학업 및 자격증 사항 요약 개요입니다.</p>
+                    <span class="click-hint">클릭하여 상세보기</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="modal-personality" class="modal" onclick="closeModal('modal-personality')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal('modal-personality')">&times;</span>
+            <h2 class="modal-title">성격 (나의 특징) - 상세 내용</h2>
+           
+            <div class="modal-body">
+                <ul>
+                    <li>조용하고 내향적인 성향</li>
+                    <li>평소에는 다소 게으른 편</li>
+                    <li>주변으로부터 성실해 보인다는 평가를 받음</li>
+                    <li>전반적으로 차분한 스타일</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-hobbies" class="modal" onclick="closeModal('modal-hobbies')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal('modal-hobbies')">&times;</span>
+            <h2 class="modal-title">취미 및 활동 - 상세 내용</h2>
+            <div class="modal-img-container">
+                <img src="img/2.png" alt="취미 이미지" class="modal-img">
+            </div>
+            <div class="modal-body">
+                <h3>▫️ 엔터테인먼트</h3>
+                <ul>
+                    <li>야구 시청, 게임, 독서, 영화, 뮤지컬, 프라모델</li>
+                </ul>
+                <h3 style="margin-top: 15px;">▫️ 음악</h3>
+                <ul>
+                    <li><strong>선호 장르:</strong> 락, 펑크락</li>
+                    <li><strong>즐겨 듣는 아티스트:</strong> 
+                        <a href="https://www.instagram.com/kachisanrecords" target="_blank" class="ig-link">까치산</a>, 
+                        <a href="https://www.instagram.com/greenflameboys_official/" target="_blank" class="ig-link">초록불꽃소년단</a>, 
+                        <a href="https://www.instagram.com/crying.nut/" target="_blank" class="ig-link">크라잉넛</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-experience" class="modal" onclick="closeModal('modal-experience')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal('modal-experience')">&times;</span>
+            <h2 class="modal-title">경험과 여정 - 상세 내용</h2>
+            <div class="modal-img-container">
+                <img src="img/3.png" alt="경험 이미지" class="modal-img">
+            </div>
+            <div class="modal-body">
+                <h3>▫️ 콘텐츠 선호</h3>
+                <ul>
+                    <li><strong>영화:</strong> 리바이어던 (2014)</li>
+                    <li><strong>뮤지컬:</strong> 킹키부츠</li>
+                    <li><strong>게임:</strong> GTA5, GTA Online, GTA San Andreas</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-goals" class="modal" onclick="closeModal('modal-goals')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal('modal-goals')">&times;</span>
+            <h2 class="modal-title">미래 목표와 꿈 - 상세 내용</h2>
+            <div class="modal-img-container">
+                <img src="img/4.jpeg" alt="목표 이미지" class="modal-img">
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li><strong>장래희망:</strong> 게임 개발자</li>
+                    <li><strong>구체적 목표:</strong> 사람들에게 사랑받는 게임 만들기</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-integration" class="modal" onclick="closeModal('modal-integration')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal('modal-integration')">&times;</span>
+            <h2 class="modal-title">통합 과정 - 상세 내용</h2>
+            <div class="modal-img-container">
+                <img src="img/5.jpeg" alt="통합과정 이미지" class="modal-img">
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li><strong>학업 준비:</strong> IT/개발 관련 진로 준비 중</li>
+                    <li><strong>자격증 보유 및 준비:</strong> 정보처리기능사, 컴퓨터활용능력</li>
+                    <li><strong>프로젝트 준비:</strong> 졸업작품 프로젝트를 위한 기본 툴 준비</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 박찬범. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                const modals = document.querySelectorAll('.modal');
+                modals.forEach(modal => {
+                    if (modal.style.display === "flex") {
+                        modal.style.display = "none";
+                        document.body.style.overflow = "auto";
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
